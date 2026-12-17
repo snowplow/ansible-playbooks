@@ -1,5 +1,7 @@
 # Snowplow Ansible Playbooks
 
+> **Note:** This repository has been archived due to a lack of recent commit activity, and is no longer actively maintained. You are welcome to keep using or forking the code under the terms of its license, but please be aware that it won't receive further updates or fixes. Thank you to everyone who has contributed!
+
 [Ansible][ansible] playbooks to install common tools, including:
 
 * The JVM ecosystem
